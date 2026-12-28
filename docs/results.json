@@ -1,0 +1,896 @@
+{
+ "generated": "2026-12-28 21:05:25",
+ "cpu_count": 16,
+ "repeats": 3,
+ "cost_model": {
+  "stat_us": 66.513,
+  "enum_fixed_us": 91.938,
+  "enum_entry_us": 3.16,
+  "mean_entries_per_dir": 3.3,
+  "breakeven_paths_per_dir": 1.54,
+  "stat_workers": 8,
+  "enum_workers": 4,
+  "stat_scaling_ms": {
+   "1": 33.0,
+   "2": 26.7,
+   "4": 16.4,
+   "8": 15.9,
+   "16": 17.7
+  },
+  "enum_scaling_ms": {
+   "1": 18.4,
+   "2": 17.1,
+   "4": 15.7,
+   "8": 17.6,
+   "16": 19.9
+  },
+  "sample_dirs": 160,
+  "index_bytes_per_entry": 585.1,
+  "resident_index_entries": 5.0
+ },
+ "workloads": [
+  {
+   "name": "esp-idf component tree",
+   "paths": 23818,
+   "directories": 3313,
+   "paths_per_directory": 7.19,
+   "timings_ms": {
+    "enumerate_all": 757.97,
+    "stat_1_thread": 1622.38,
+    "stat_pooled": 817.81,
+    "bulkstat_plan": 696.26
+   },
+   "detail": {
+    "enumerate_all": {
+     "paths": 23818,
+     "elapsed_ms": 702.76,
+     "enumerated_dirs": 3313,
+     "stat_calls": 3312,
+     "directory_corrections": 3312,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_1_thread": {
+     "paths": 23818,
+     "elapsed_ms": 1554.18,
+     "enumerated_dirs": 0,
+     "stat_calls": 23818,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_pooled": {
+     "paths": 23818,
+     "elapsed_ms": 753.34,
+     "enumerated_dirs": 0,
+     "stat_calls": 23818,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "bulkstat_plan": {
+     "paths": 23818,
+     "elapsed_ms": 611.14,
+     "enumerated_dirs": 2350,
+     "stat_calls": 3964,
+     "directory_corrections": 3001,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    }
+   },
+   "plans": {
+    "enumerate_all": {
+     "directories": 3313,
+     "enumerated_dirs": 3313,
+     "stat_paths": 0,
+     "predicted_ms": 339.14
+    },
+    "stat_1_thread": {
+     "directories": 3313,
+     "enumerated_dirs": 0,
+     "stat_paths": 23818,
+     "predicted_ms": 1584.2
+    },
+    "stat_pooled": {
+     "directories": 3313,
+     "enumerated_dirs": 0,
+     "stat_paths": 23818,
+     "predicted_ms": 1584.2
+    },
+    "bulkstat_plan": {
+     "directories": 3313,
+     "enumerated_dirs": 2350,
+     "stat_paths": 963,
+     "predicted_ms": 328.6
+    }
+   },
+   "clairvoyant_plan": {
+    "directories": 3313,
+    "enumerated_dirs": 2350,
+    "stat_paths": 963,
+    "predicted_ms": 352.32
+   },
+   "plan_quality": {
+    "guessed_cost_ms": 352.32,
+    "clairvoyant_cost_ms": 352.32,
+    "cost_of_guessing": 1.0
+   },
+   "verification": {
+    "compared": 4000,
+    "missing": 0,
+    "mismatches": {
+     "attributes": 0,
+     "size": 0,
+     "created": 0,
+     "written": 0,
+     "accessed": 1036
+    },
+    "checked_fields": [
+     "attributes",
+     "size",
+     "created",
+     "written"
+    ],
+    "checked_failures": 0,
+    "identical": true,
+    "examples": []
+   }
+  },
+  {
+   "name": "python site-packages",
+   "paths": 1494,
+   "directories": 171,
+   "paths_per_directory": 8.74,
+   "timings_ms": {
+    "enumerate_all": 41.44,
+    "stat_1_thread": 82.55,
+    "stat_pooled": 43.51,
+    "bulkstat_plan": 44.9
+   },
+   "detail": {
+    "enumerate_all": {
+     "paths": 1494,
+     "elapsed_ms": 38.01,
+     "enumerated_dirs": 171,
+     "stat_calls": 170,
+     "directory_corrections": 170,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_1_thread": {
+     "paths": 1494,
+     "elapsed_ms": 78.05,
+     "enumerated_dirs": 0,
+     "stat_calls": 1494,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_pooled": {
+     "paths": 1494,
+     "elapsed_ms": 39.15,
+     "enumerated_dirs": 0,
+     "stat_calls": 1494,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "bulkstat_plan": {
+     "paths": 1494,
+     "elapsed_ms": 38.66,
+     "enumerated_dirs": 164,
+     "stat_calls": 177,
+     "directory_corrections": 170,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    }
+   },
+   "plans": {
+    "enumerate_all": {
+     "directories": 171,
+     "enumerated_dirs": 171,
+     "stat_paths": 0,
+     "predicted_ms": 17.5
+    },
+    "stat_1_thread": {
+     "directories": 171,
+     "enumerated_dirs": 0,
+     "stat_paths": 1494,
+     "predicted_ms": 99.37
+    },
+    "stat_pooled": {
+     "directories": 171,
+     "enumerated_dirs": 0,
+     "stat_paths": 1494,
+     "predicted_ms": 99.37
+    },
+    "bulkstat_plan": {
+     "directories": 171,
+     "enumerated_dirs": 164,
+     "stat_paths": 7,
+     "predicted_ms": 18.4
+    }
+   },
+   "clairvoyant_plan": {
+    "directories": 171,
+    "enumerated_dirs": 164,
+    "stat_paths": 7,
+    "predicted_ms": 20.24
+   },
+   "plan_quality": {
+    "guessed_cost_ms": 20.24,
+    "clairvoyant_cost_ms": 20.24,
+    "cost_of_guessing": 1.0
+   },
+   "verification": {
+    "compared": 1494,
+    "missing": 0,
+    "mismatches": {
+     "attributes": 0,
+     "size": 0,
+     "created": 0,
+     "written": 0,
+     "accessed": 745
+    },
+    "checked_fields": [
+     "attributes",
+     "size",
+     "created",
+     "written"
+    ],
+    "checked_failures": 0,
+    "identical": true,
+    "examples": []
+   }
+  },
+  {
+   "name": "WinSxS manifests",
+   "paths": 31550,
+   "directories": 1,
+   "paths_per_directory": 31550.0,
+   "timings_ms": {
+    "enumerate_all": 591.14,
+    "stat_1_thread": 3151.6,
+    "stat_pooled": 1344.97,
+    "bulkstat_plan": 600.36
+   },
+   "detail": {
+    "enumerate_all": {
+     "paths": 31550,
+     "elapsed_ms": 357.23,
+     "enumerated_dirs": 1,
+     "stat_calls": 0,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_1_thread": {
+     "paths": 31550,
+     "elapsed_ms": 2911.27,
+     "enumerated_dirs": 0,
+     "stat_calls": 31550,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_pooled": {
+     "paths": 31550,
+     "elapsed_ms": 1089.6,
+     "enumerated_dirs": 0,
+     "stat_calls": 31550,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "bulkstat_plan": {
+     "paths": 31550,
+     "elapsed_ms": 370.89,
+     "enumerated_dirs": 1,
+     "stat_calls": 0,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    }
+   },
+   "plans": {
+    "enumerate_all": {
+     "directories": 1,
+     "enumerated_dirs": 1,
+     "stat_paths": 0,
+     "predicted_ms": 0.1
+    },
+    "stat_1_thread": {
+     "directories": 1,
+     "enumerated_dirs": 0,
+     "stat_paths": 31550,
+     "predicted_ms": 2098.48
+    },
+    "stat_pooled": {
+     "directories": 1,
+     "enumerated_dirs": 0,
+     "stat_paths": 31550,
+     "predicted_ms": 2098.48
+    },
+    "bulkstat_plan": {
+     "directories": 1,
+     "enumerated_dirs": 1,
+     "stat_paths": 0,
+     "predicted_ms": 164.3
+    }
+   },
+   "clairvoyant_plan": {
+    "directories": 1,
+    "enumerated_dirs": 1,
+    "stat_paths": 0,
+    "predicted_ms": 99.78
+   },
+   "plan_quality": {
+    "guessed_cost_ms": 99.78,
+    "clairvoyant_cost_ms": 99.78,
+    "cost_of_guessing": 1.0
+   },
+   "verification": {
+    "compared": 4000,
+    "missing": 0,
+    "mismatches": {
+     "attributes": 0,
+     "size": 0,
+     "created": 0,
+     "written": 0,
+     "accessed": 2325
+    },
+    "checked_fields": [
+     "attributes",
+     "size",
+     "created",
+     "written"
+    ],
+    "checked_failures": 0,
+    "identical": true,
+    "examples": []
+   }
+  },
+  {
+   "name": "matplotlib import trace",
+   "paths": 328,
+   "directories": 40,
+   "paths_per_directory": 8.2,
+   "timings_ms": {
+    "enumerate_all": 11.12,
+    "stat_1_thread": 22.17,
+    "stat_pooled": 11.24,
+    "bulkstat_plan": 11.22
+   },
+   "detail": {
+    "enumerate_all": {
+     "paths": 328,
+     "elapsed_ms": 10.16,
+     "enumerated_dirs": 40,
+     "stat_calls": 0,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_1_thread": {
+     "paths": 328,
+     "elapsed_ms": 20.92,
+     "enumerated_dirs": 0,
+     "stat_calls": 328,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_pooled": {
+     "paths": 328,
+     "elapsed_ms": 10.15,
+     "enumerated_dirs": 0,
+     "stat_calls": 328,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "bulkstat_plan": {
+     "paths": 328,
+     "elapsed_ms": 9.66,
+     "enumerated_dirs": 32,
+     "stat_calls": 9,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 1,
+     "missing": 0
+    }
+   },
+   "plans": {
+    "enumerate_all": {
+     "directories": 40,
+     "enumerated_dirs": 40,
+     "stat_paths": 0,
+     "predicted_ms": 4.09
+    },
+    "stat_1_thread": {
+     "directories": 40,
+     "enumerated_dirs": 0,
+     "stat_paths": 328,
+     "predicted_ms": 21.82
+    },
+    "stat_pooled": {
+     "directories": 40,
+     "enumerated_dirs": 0,
+     "stat_paths": 328,
+     "predicted_ms": 21.82
+    },
+    "bulkstat_plan": {
+     "directories": 40,
+     "enumerated_dirs": 33,
+     "stat_paths": 7,
+     "predicted_ms": 4.7
+    }
+   },
+   "clairvoyant_plan": {
+    "directories": 40,
+    "enumerated_dirs": 32,
+    "stat_paths": 9,
+    "predicted_ms": 5.16
+   },
+   "plan_quality": {
+    "guessed_cost_ms": 5.23,
+    "clairvoyant_cost_ms": 5.16,
+    "cost_of_guessing": 1.013
+   },
+   "verification": {
+    "compared": 328,
+    "missing": 0,
+    "mismatches": {
+     "attributes": 0,
+     "size": 0,
+     "created": 0,
+     "written": 0,
+     "accessed": 124
+    },
+    "checked_fields": [
+     "attributes",
+     "size",
+     "created",
+     "written"
+    ],
+    "checked_failures": 0,
+    "identical": true,
+    "examples": []
+   }
+  },
+  {
+   "name": "CMakeLists dirty check",
+   "paths": 646,
+   "directories": 646,
+   "paths_per_directory": 1.0,
+   "timings_ms": {
+    "enumerate_all": 109.25,
+    "stat_1_thread": 38.71,
+    "stat_pooled": 23.18,
+    "bulkstat_plan": 19.83
+   },
+   "detail": {
+    "enumerate_all": {
+     "paths": 646,
+     "elapsed_ms": 106.79,
+     "enumerated_dirs": 646,
+     "stat_calls": 0,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_1_thread": {
+     "paths": 646,
+     "elapsed_ms": 36.79,
+     "enumerated_dirs": 0,
+     "stat_calls": 646,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_pooled": {
+     "paths": 646,
+     "elapsed_ms": 21.04,
+     "enumerated_dirs": 0,
+     "stat_calls": 646,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "bulkstat_plan": {
+     "paths": 646,
+     "elapsed_ms": 18.19,
+     "enumerated_dirs": 0,
+     "stat_calls": 646,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    }
+   },
+   "plans": {
+    "enumerate_all": {
+     "directories": 646,
+     "enumerated_dirs": 646,
+     "stat_paths": 0,
+     "predicted_ms": 66.13
+    },
+    "stat_1_thread": {
+     "directories": 646,
+     "enumerated_dirs": 0,
+     "stat_paths": 646,
+     "predicted_ms": 42.97
+    },
+    "stat_pooled": {
+     "directories": 646,
+     "enumerated_dirs": 0,
+     "stat_paths": 646,
+     "predicted_ms": 42.97
+    },
+    "bulkstat_plan": {
+     "directories": 646,
+     "enumerated_dirs": 0,
+     "stat_paths": 646,
+     "predicted_ms": 42.97
+    }
+   },
+   "clairvoyant_plan": {
+    "directories": 646,
+    "enumerated_dirs": 0,
+    "stat_paths": 646,
+    "predicted_ms": 42.97
+   },
+   "plan_quality": {
+    "guessed_cost_ms": 42.97,
+    "clairvoyant_cost_ms": 42.97,
+    "cost_of_guessing": 1.0
+   },
+   "verification": {
+    "compared": 646,
+    "missing": 0,
+    "mismatches": {
+     "attributes": 0,
+     "size": 0,
+     "created": 0,
+     "written": 0,
+     "accessed": 0
+    },
+    "checked_fields": [
+     "attributes",
+     "size",
+     "created",
+     "written"
+    ],
+    "checked_failures": 0,
+    "identical": true,
+    "examples": []
+   }
+  },
+  {
+   "name": "package init markers",
+   "paths": 78,
+   "directories": 78,
+   "paths_per_directory": 1.0,
+   "timings_ms": {
+    "enumerate_all": 12.86,
+    "stat_1_thread": 5.22,
+    "stat_pooled": 4.24,
+    "bulkstat_plan": 4.15
+   },
+   "detail": {
+    "enumerate_all": {
+     "paths": 78,
+     "elapsed_ms": 12.64,
+     "enumerated_dirs": 78,
+     "stat_calls": 0,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_1_thread": {
+     "paths": 78,
+     "elapsed_ms": 4.99,
+     "enumerated_dirs": 0,
+     "stat_calls": 78,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_pooled": {
+     "paths": 78,
+     "elapsed_ms": 4.03,
+     "enumerated_dirs": 0,
+     "stat_calls": 78,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "bulkstat_plan": {
+     "paths": 78,
+     "elapsed_ms": 3.95,
+     "enumerated_dirs": 0,
+     "stat_calls": 78,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    }
+   },
+   "plans": {
+    "enumerate_all": {
+     "directories": 78,
+     "enumerated_dirs": 78,
+     "stat_paths": 0,
+     "predicted_ms": 7.98
+    },
+    "stat_1_thread": {
+     "directories": 78,
+     "enumerated_dirs": 0,
+     "stat_paths": 78,
+     "predicted_ms": 5.19
+    },
+    "stat_pooled": {
+     "directories": 78,
+     "enumerated_dirs": 0,
+     "stat_paths": 78,
+     "predicted_ms": 5.19
+    },
+    "bulkstat_plan": {
+     "directories": 78,
+     "enumerated_dirs": 0,
+     "stat_paths": 78,
+     "predicted_ms": 5.19
+    }
+   },
+   "clairvoyant_plan": {
+    "directories": 78,
+    "enumerated_dirs": 0,
+    "stat_paths": 78,
+    "predicted_ms": 5.19
+   },
+   "plan_quality": {
+    "guessed_cost_ms": 5.19,
+    "clairvoyant_cost_ms": 5.19,
+    "cost_of_guessing": 1.0
+   },
+   "verification": {
+    "compared": 78,
+    "missing": 0,
+    "mismatches": {
+     "attributes": 0,
+     "size": 0,
+     "created": 0,
+     "written": 0,
+     "accessed": 0
+    },
+    "checked_fields": [
+     "attributes",
+     "size",
+     "created",
+     "written"
+    ],
+    "checked_failures": 0,
+    "identical": true,
+    "examples": []
+   }
+  },
+  {
+   "name": "WinSxS spot check",
+   "paths": 40,
+   "directories": 1,
+   "paths_per_directory": 40.0,
+   "timings_ms": {
+    "enumerate_all": 140.96,
+    "stat_1_thread": 2.47,
+    "stat_pooled": 3.08,
+    "bulkstat_plan": 3.03
+   },
+   "detail": {
+    "enumerate_all": {
+     "paths": 40,
+     "elapsed_ms": 138.31,
+     "enumerated_dirs": 1,
+     "stat_calls": 0,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_1_thread": {
+     "paths": 40,
+     "elapsed_ms": 2.19,
+     "enumerated_dirs": 0,
+     "stat_calls": 40,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_pooled": {
+     "paths": 40,
+     "elapsed_ms": 2.75,
+     "enumerated_dirs": 0,
+     "stat_calls": 40,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "bulkstat_plan": {
+     "paths": 40,
+     "elapsed_ms": 2.71,
+     "enumerated_dirs": 0,
+     "stat_calls": 40,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    }
+   },
+   "plans": {
+    "enumerate_all": {
+     "directories": 1,
+     "enumerated_dirs": 1,
+     "stat_paths": 0,
+     "predicted_ms": 0.1
+    },
+    "stat_1_thread": {
+     "directories": 1,
+     "enumerated_dirs": 0,
+     "stat_paths": 40,
+     "predicted_ms": 2.66
+    },
+    "stat_pooled": {
+     "directories": 1,
+     "enumerated_dirs": 0,
+     "stat_paths": 40,
+     "predicted_ms": 2.66
+    },
+    "bulkstat_plan": {
+     "directories": 1,
+     "enumerated_dirs": 0,
+     "stat_paths": 40,
+     "predicted_ms": 2.66
+    }
+   },
+   "clairvoyant_plan": {
+    "directories": 1,
+    "enumerated_dirs": 0,
+    "stat_paths": 40,
+    "predicted_ms": 2.66
+   },
+   "plan_quality": {
+    "guessed_cost_ms": 2.66,
+    "clairvoyant_cost_ms": 2.66,
+    "cost_of_guessing": 1.0
+   },
+   "verification": {
+    "compared": 40,
+    "missing": 0,
+    "mismatches": {
+     "attributes": 0,
+     "size": 0,
+     "created": 0,
+     "written": 0,
+     "accessed": 0
+    },
+    "checked_fields": [
+     "attributes",
+     "size",
+     "created",
+     "written"
+    ],
+    "checked_failures": 0,
+    "identical": true,
+    "examples": []
+   }
+  },
+  {
+   "name": "System32 spot check",
+   "paths": 24,
+   "directories": 1,
+   "paths_per_directory": 24.0,
+   "timings_ms": {
+    "enumerate_all": 16.21,
+    "stat_1_thread": 1.43,
+    "stat_pooled": 2.19,
+    "bulkstat_plan": 2.31
+   },
+   "detail": {
+    "enumerate_all": {
+     "paths": 24,
+     "elapsed_ms": 15.89,
+     "enumerated_dirs": 1,
+     "stat_calls": 4,
+     "directory_corrections": 4,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_1_thread": {
+     "paths": 24,
+     "elapsed_ms": 1.37,
+     "enumerated_dirs": 0,
+     "stat_calls": 24,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "stat_pooled": {
+     "paths": 24,
+     "elapsed_ms": 2.13,
+     "enumerated_dirs": 0,
+     "stat_calls": 24,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    },
+    "bulkstat_plan": {
+     "paths": 24,
+     "elapsed_ms": 2.17,
+     "enumerated_dirs": 0,
+     "stat_calls": 24,
+     "directory_corrections": 0,
+     "abandoned_enumerations": 0,
+     "missing": 0
+    }
+   },
+   "plans": {
+    "enumerate_all": {
+     "directories": 1,
+     "enumerated_dirs": 1,
+     "stat_paths": 0,
+     "predicted_ms": 0.1
+    },
+    "stat_1_thread": {
+     "directories": 1,
+     "enumerated_dirs": 0,
+     "stat_paths": 24,
+     "predicted_ms": 1.6
+    },
+    "stat_pooled": {
+     "directories": 1,
+     "enumerated_dirs": 0,
+     "stat_paths": 24,
+     "predicted_ms": 1.6
+    },
+    "bulkstat_plan": {
+     "directories": 1,
+     "enumerated_dirs": 0,
+     "stat_paths": 24,
+     "predicted_ms": 1.6
+    }
+   },
+   "clairvoyant_plan": {
+    "directories": 1,
+    "enumerated_dirs": 0,
+    "stat_paths": 24,
+    "predicted_ms": 1.6
+   },
+   "plan_quality": {
+    "guessed_cost_ms": 1.6,
+    "clairvoyant_cost_ms": 1.6,
+    "cost_of_guessing": 1.0
+   },
+   "verification": {
+    "compared": 24,
+    "missing": 0,
+    "mismatches": {
+     "attributes": 0,
+     "size": 0,
+     "created": 0,
+     "written": 0,
+     "accessed": 0
+    },
+    "checked_fields": [
+     "attributes",
+     "size",
+     "created",
+     "written"
+    ],
+    "checked_failures": 0,
+    "identical": true,
+    "examples": []
+   }
+  }
+ ],
+ "volume_index": {
+  "volume": "D",
+  "records": 201270,
+  "seconds": 0.495,
+  "us_per_record": 2.459,
+  "note": "partial pass over the volume index, priced per record"
+ }
+}

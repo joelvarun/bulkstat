@@ -1,0 +1,4 @@
+# bulkstat itself needs only the standard library and Windows.
+# These are for the demo, the chart and the tests.
+matplotlib>=3.8
+pytest>=8.0
